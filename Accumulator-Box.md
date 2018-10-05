@@ -10,7 +10,7 @@ The accumulator is the source of energy for the vehicle, and its design must be 
 * Create a list of what is going in the accumulator (BMS,IMD,Thermistor_expan, cells, etc.)
 * Once the list is created talk to Dmitrii/Harsimran about feasibility of fitting everything in
 * Using Solidworks, develop a model of what the accumulator will look like with everything in it (BMS, IMD, Cells and their modules, etc.) [Ask Harsimran or Dmitrii about whether they are wanting to do this or if they want you guys to do this - presents a good CAD practice opportunity]
-* Create a schematic in Altium detailing the high level connections, and slowly breaking it down. 
+* Create a schematic in Altium detailing the high level connections, and slowly break it down. 
 * This model will take long, when doing this keep all the rules in mind and place each component as if it were adhering to all rules (if you need CAD help ask Chris - he is a wizard at CAD)
 * Figure out how the cell stacks (1s5p for instance) will hook up, what type of cable, battery lugs, and insulation type.
 * Choose an appropriate cell level fuse (Are we using cell level fuses - make a case as to why or why not)
